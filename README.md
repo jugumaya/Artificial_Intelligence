@@ -1,0 +1,1 @@
+Developed an image classification system using a custom CNN architecture, Sobel edge detection for feature enhancement, and transfer learning with pretrained models such as ResNet50. Compared model performances and evaluated classification accuracy on the target dataset.
